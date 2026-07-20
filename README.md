@@ -1,8 +1,8 @@
-# 🗂️ Smart File Organizer
+# Smart File Organizer
 
 Ein intelligentes Python-Tool zur automatischen Organisation von Dateien in Verzeichnissen.
 
-## Features ✨
+## Features 
 
 - **Nach Dateityp organisieren** - Sortiert Dateien automatisch in Ordner (Bilder, Dokumente, Videos, etc.)
 - **Nach Datum organisieren** - Sortiert Dateien nach Änderungsdatum (Jahr/Monat)
@@ -10,7 +10,7 @@ Ein intelligentes Python-Tool zur automatischen Organisation von Dateien in Verz
 - **Duplikat-Schutz** - Verhindert automatisch das Überschreiben von Dateien
 - **Einfache Bedienung** - Interaktives Menü
 
-## Installation 🚀
+## Installation 
 
 ### Anforderungen
 - Python 3.6+
